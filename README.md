@@ -1,4 +1,15 @@
 # DuTLR-Net
-Place datasets under the data directory (e.g., data/PaviaU/...)
-Run the project:
- "python train.py"
+Data
+
+All datasets must be placed under the following structure:
+
+data/<dataset_name>/...
+
+Example:
+
+data/PaviaU/...
+Run
+
+Execute the training script from the project root:
+
+python train.py
