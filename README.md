@@ -1,11 +1,3 @@
 # DuTLR-Net
 
-* Data
-
-Place all datasets under the data folder.
-
-* Run
-
-Run the training script:
-
-python train.py
+The source code and datasets will be publicly available after the paper is accepted.
